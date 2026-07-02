@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Production output
+dist/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Local tooling and temporary files
+.cache/
+.vercel/
+coverage/
+work/
+outputs/
+*.local
